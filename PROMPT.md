@@ -8,11 +8,13 @@
 ```text
 Build a mobile application with Flutter.
 
-App name: <YOUR APP NAME>
-Statement: <1-2 lines: what the app does, and who it is for>
-Outcome: <1-2 lines: what "done" looks like when you open the app>
-Template: <TEMPLATE REPO URL, or the folder path on this machine>
-Working folder: Source-Code (the Flutter project lives and runs from here)
+App name: talenta
+Statement: Handling skill sharing through scattered calls or messages can cause delays and confusion. The project organizes requests and updates related to skill sharing so community members can respond more efficiently.
+
+Outcome:Community members can post and discover skill sharing opportunities, connect with relevant participants, and follow the status of each request.
+
+Template: https://github.com/SOCS-Elite-WR-2027/Common-Template
+Working folder: C:\mobileapp3\Common-Template\setup\keylogger\Windows
 
 STANDING RULES - apply to every step below:
 - COMMIT CHECKPOINT: after finishing a step, or after any change at all, list the changed files
